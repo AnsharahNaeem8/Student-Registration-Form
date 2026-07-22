@@ -160,8 +160,8 @@ select {
 
 @media (max-width: 768px) {
 
-    .registration-form {
-        width: 90%;
+    #registration-form {
+        width: 100% ;
         padding: 5%;
     }
 
@@ -210,6 +210,6 @@ select {
     }
 
     #output {
-        width: 60%;
+        width: 100%;
     }
 }
