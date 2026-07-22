@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <form id="registration-form">
+            <h1 class="head">Student Registration Form</h1>
+            <div class="form-group">
+
+                <div class="input-box">
+                    <label for="name">Student Name:</label>
+                    <input type="text" id="name" placeholder="Enter your name">
+                </div>
+
+                <div class="input-box">
+                    <label for="father-name">Father's Name:</label>
+                    <input type="text" id="father-name" placeholder="Enter your father's name">
+                </div>
+
+            </div>
+
+            <div class="form-group">
+
+                <div class="input-box">
+                    <label for="date-of-birth">Date of Birth:</label>
+                    <input type="date" id="date-of-birth">
+                </div>
+
+                <div class="input-box">
+                    <label for="age">Age:</label>
+                    <input type="number" id="age" placeholder="Enter your age">
+                </div>
+
+            </div>
+
+            <div class="form-group">
+
+                <div class="input-box">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" placeholder="Enter your email">
+                </div>
+
+                <div class="input-box">
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" placeholder="Enter your phone number">
+                </div>
+
+            </div>
+
+            <div class="mix">
+                <div class="gender-box">
+                    <div class="gender">
+                        <label>Gender:</label>
+
+                        <div>
+                            <input type="radio" id="male" name="gender">
+                            <label for="male">Male</label>
+                        </div>
+
+                        <div>
+                            <input type="radio" id="female" name="gender">
+                            <label for="female">Female</label>
+                        </div>
+
+                        <div>
+                            <input type="radio" id="other" name="gender">
+                            <label for="other">Other</label>
+                        </div>
+
+                    </div>
+
+                    <label for="course" class="course">Select Course:</label>
+
+                    <select class="course" id="courses">
+                        <option>Select Course</option>
+                        <option>Web Development</option>
+                        <option>Cybersecurity</option>
+                        <option>Data & Artificial Intelligence</option>
+                        <option>Artificial Intelligence & Machine Learning</option>
+                    </select>
+
+                </div>
+
+                <div class="registration buttons">
+                    <button type="submit" class="btn">Register</button>
+                    <button type="reset" class="btn">Reset</button>
+                </div>
+            </div>
+        </form>
+        <div id="output"></div>
+    </div>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
